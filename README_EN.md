@@ -9,7 +9,7 @@
 Lightweight, customizable local to-do desktop widget<br>
 Built with Tauri 2 + React
 
-[Issues](https://github.com/SeaZhusp/LiteNote/issues) · [Releases](https://github.com/SeaZhusp/LiteNote/releases)
+[Issues](https://github.com/SeaZhusp/LiteNote/issues) · [Upstream releases](https://github.com/SeaZhusp/LiteNote/releases) · [简体中文](README.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![React 19](https://img.shields.io/badge/React-19-blue?logo=react)
@@ -19,6 +19,15 @@ Built with Tauri 2 + React
 </div>
 
 ---
+
+## The `codex/local-main` branch
+
+[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) is the maintenance branch of `morty6688/LiteNote`. It includes the following changes compared with [upstream `main`](https://github.com/SeaZhusp/LiteNote/tree/main).
+
+- **Automatic priority sorting.** Enable it under Settings → General. It is off by default. In both Full and Focus modes, active tasks are grouped by pin status, with pinned tasks first. Each group is sorted from Urgent to Important, Attention, and Normal.
+- **Drag to reorder tasks within a priority group.** With automatic sorting enabled, you can still drag tasks with the same priority and pin status to reorder them in Full mode. The order is saved locally. [Upstream PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
+- **Multi-monitor window placement.** On restore, the app checks every display's work area, preserving visible window positions on secondary displays even when scaling differs. Fully off-screen windows are moved back, preferably to the primary display. [Upstream PR #21](https://github.com/SeaZhusp/LiteNote/pull/21)
+- **Restore manually shortened windows.** The app restores the manually adjusted Full-mode window size on restart or when returning from Focus mode.
 
 ## Why LiteNote
 
@@ -100,7 +109,7 @@ Defaults: Glass theme, 88% panel opacity, popup reminders 15 minutes ahead, cloc
 
 ## Installation
 
-Download the latest version from [GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases).
+Download official installers from [upstream GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases). To use the changes listed above, build `codex/local-main` from source using the steps below.
 
 > **Windows users:** Some enterprise/LTSC editions of Windows 10 may lack WebView2 Runtime. The installer does not install it automatically; if the app fails to start, install [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) manually.
 
@@ -119,7 +128,7 @@ Download the latest version from [GitHub Releases](https://github.com/SeaZhusp/L
 ### Steps
 
 ```bash
-git clone https://github.com/SeaZhusp/LiteNote.git
+git clone --branch codex/local-main https://github.com/morty6688/LiteNote.git
 cd LiteNote
 
 pnpm install

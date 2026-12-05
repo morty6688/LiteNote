@@ -9,7 +9,7 @@
 轻量、可定制的本地待办桌面小部件<br>
 基于 Tauri 2 + React 构建
 
-[反馈问题](https://github.com/SeaZhusp/LiteNote/issues) · [下载最新版](https://github.com/SeaZhusp/LiteNote/releases)
+[反馈问题](https://github.com/SeaZhusp/LiteNote/issues) · [上游发行版](https://github.com/SeaZhusp/LiteNote/releases) · [English](README_EN.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![React 19](https://img.shields.io/badge/React-19-blue?logo=react)
@@ -19,6 +19,15 @@
 </div>
 
 ---
+
+## `codex/local-main` 维护分支
+
+[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) 是 `morty6688/LiteNote` 的维护分支，包含以下相对[上游 `main`](https://github.com/SeaZhusp/LiteNote/tree/main) 的改动。
+
+- **按优先级自动排序**。在「设置 → 常规」中开启，默认关闭。开启后，完整模式和专注模式中的未完成待办先分为置顶和未置顶两组，置顶组在前，各组内按「紧急 → 重要 → 注意 → 普通」排列。
+- **同级待办拖拽排序**。开启自动排序后，完整模式仍可拖拽调整优先级和置顶状态均相同的待办，顺序会保存在本机。[上游 PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
+- **多显示器窗口位置恢复**。恢复窗口时会检查所有显示器的工作区，保留副屏上的可见位置，兼容不同缩放比例。窗口完全离屏时优先移回主屏工作区。[上游 PR #21](https://github.com/SeaZhusp/LiteNote/pull/21)
+- **保留手动缩矮的窗口尺寸**。重启应用或从专注模式切回完整模式时，会恢复手动调整过的完整模式窗口尺寸。
 
 ## 为什么选择轻签
 
@@ -100,7 +109,7 @@
 
 ## 下载安装
 
-前往 [GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases) 下载最新版本。
+官方安装包见[上游 GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases)。若要使用本分支的改动，请按下方步骤从源码构建 `codex/local-main`。
 
 > **Windows 用户注意：** 部分精简版 / 企业版 Windows 10 可能缺少 WebView2 运行时。安装包不会自动安装该运行时，若启动失败，请手动安装 [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
@@ -119,7 +128,7 @@
 ### 步骤
 
 ```bash
-git clone https://github.com/SeaZhusp/LiteNote.git
+git clone --branch codex/local-main https://github.com/morty6688/LiteNote.git
 cd LiteNote
 
 pnpm install
