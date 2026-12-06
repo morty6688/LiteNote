@@ -25,9 +25,13 @@ Built with Tauri 2 + React
 [`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) is the maintenance branch of `morty6688/LiteNote`. It includes the following changes compared with [upstream `main`](https://github.com/SeaZhusp/LiteNote/tree/main).
 
 - **Automatic priority sorting.** Enable it under Settings → General. It is off by default. In both Full and Focus modes, active tasks are grouped by pin status, with pinned tasks first. Each group is sorted from Urgent to Important, Attention, and Normal.
-- **Drag to reorder tasks within a priority group.** With automatic sorting enabled, you can still drag tasks with the same priority and pin status to reorder them in Full mode. The order is saved locally. [Upstream PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
+- **Drag to reorder tasks within a priority group.** With automatic sorting enabled, you can still drag tasks with the same priority and pin status to reorder them in Full mode. When WebDAV is enabled, the manual order syncs with your tasks. [Upstream PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
 - **Multi-monitor window placement.** On restore, the app checks every display's work area, preserving visible window positions on secondary displays even when scaling differs. Fully off-screen windows are moved back, preferably to the primary display. [Upstream PR #21](https://github.com/SeaZhusp/LiteNote/pull/21)
 - **Restore manually shortened windows.** The app restores the manually adjusted Full-mode window size on restart or when returning from Focus mode.
+- **Scrollable list dropdown in short windows.** The list entries scroll inside the dropdown, keeping **New list** visible at the bottom.
+- **Save new tasks after entering text.** A new task stays in draft while you type. Press `Enter` or leave the editor to save it. Empty drafts are discarded. When using an input method, `Enter` can confirm a candidate and let you keep editing.
+- **Two-way WebDAV sync across devices.** Automatic sync and **Sync now** merge lists, tasks, and deletions. Each device writes only its own snapshot. With sync enabled on Windows, LiteNote also attempts to sync after saving list or task changes and when you switch back from another app.
+- **Sync list visibility across devices.** Closing a list window on Windows marks that list as hidden. Reopening it from the tray's **Manage lists** menu syncs it as visible again. Android versions that use the same sync format can also sync this state.
 
 ## Why LiteNote
 
@@ -66,7 +70,7 @@ Most to-do apps pile on features and grow heavy — not ideal for a sticky-on-de
 
 ### Data & sync
 
-- **WebDAV sync** — Built-in Jianguoyun preset. Automatic and manual sync merge lists, tasks and deletions. Each device publishes its own snapshot. Windows can import the existing `.v2.json` backup on first sync. Windows and Android use the same server, account and remote path.
+- **WebDAV sync** — Built-in Jianguoyun preset, automatic sync every five minutes, and manual sync. See [Set up WebDAV sync](#set-up-webdav-sync).
 - **Export** — Export the current list to a txt file, split into pending and completed sections
 
 ### Personalization
@@ -98,6 +102,14 @@ Defaults: Glass theme, 88% panel opacity, popup reminders 15 minutes ahead, cloc
   <img src="docs/images/maoboli.png" width="32%" alt="Glass effect">&nbsp;
   <img src="docs/images/qianse.png" width="32%" alt="Light theme">&nbsp;
 </p>
+
+## Set up WebDAV sync
+
+1. Open **Settings → Sync**, enable WebDAV sync, and enter the server URL, account, password, and remote file path. Jianguoyun users can select the built-in preset.
+2. Use the same server URL, account, and remote file path on each device. To sync with Android, use a version that supports per-device snapshots. With the default path `/LiteNote/litenote.json`, LiteNote stores device snapshots in `/LiteNote/litenote.sync/`.
+3. Click **Test connection**. When the test succeeds, click **Sync now** to merge local and remote data.
+
+On the first sync after a Windows upgrade, LiteNote merges in any existing `.v2.json` backup for the configured path. **Restore pre-migration backup** replaces local lists and tasks with the pre-migration data. If only an older backup is available, restoring it replaces the tasks in the default list.
 
 ## Use cases
 
