@@ -22,11 +22,11 @@ Built with Tauri 2 + React
 
 ## The `codex/local-main` branch
 
-[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) is the maintenance branch of `morty6688/LiteNote`. It includes the following changes compared with [upstream `main`](https://github.com/SeaZhusp/LiteNote/tree/main).
+[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) is the maintenance branch of `morty6688/LiteNote`. The features and fixes below have been merged into [upstream `main`](https://github.com/SeaZhusp/LiteNote/tree/main).
 
 - **Automatic priority sorting.** Enable it under Settings → General. It is off by default. In both Full and Focus modes, active tasks are grouped by pin status, with pinned tasks first. Each group is sorted from Urgent to Important, Attention, and Normal.
 - **Drag to reorder tasks within a priority group.** With automatic sorting enabled, you can still drag tasks with the same priority and pin status to reorder them in Full mode. When WebDAV is enabled, the manual order syncs with your tasks. [Upstream PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
-- **Multi-monitor window placement.** On restore, the app checks every display's work area, preserving visible window positions on secondary displays even when scaling differs. Fully off-screen windows are moved back, preferably to the primary display. [Upstream PR #21](https://github.com/SeaZhusp/LiteNote/pull/21)
+- **Multi-monitor window placement.** On restore, the app checks every display's work area, preserving visible window positions on secondary displays even when scaling differs. Fully off-screen windows are moved back, preferably to the primary display. [Upstream PR #30](https://github.com/SeaZhusp/LiteNote/pull/30)
 - **Restore manually shortened windows.** The app restores the manually adjusted Full-mode window size on restart or when returning from Focus mode.
 - **Scrollable list dropdown in short windows.** The list entries scroll inside the dropdown, keeping **New list** visible at the bottom.
 - **Save new tasks after entering text.** A new task stays in draft while you type. Press `Enter` or leave the editor to save it. Empty drafts are discarded. When using an input method, `Enter` can confirm a candidate and let you keep editing.
@@ -70,7 +70,7 @@ Most to-do apps pile on features and grow heavy — not ideal for a sticky-on-de
 
 ### Data & sync
 
-- **WebDAV sync** — Built-in Jianguoyun preset, automatic sync every five minutes, and manual sync. See [Set up WebDAV sync](#set-up-webdav-sync).
+- **WebDAV sync** — Built-in Jianguoyun preset. Sync runs automatically every five minutes when enabled and can also be started manually. Both merge lists, tasks and deletions. Each device publishes its own snapshot. See [Set up WebDAV sync](#set-up-webdav-sync) for backup import and Android configuration.
 - **Export** — Export the current list to a txt file, split into pending and completed sections
 
 ### Personalization
@@ -121,7 +121,7 @@ On the first sync after a Windows upgrade, LiteNote merges in any existing `.v2.
 
 ## Installation
 
-Download official installers from [upstream GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases). To use the changes listed above, build `codex/local-main` from source using the steps below.
+Download official installers from [upstream GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases). To use the current maintenance branch, build `codex/local-main` from source using the steps below.
 
 > **Windows users:** Some enterprise/LTSC editions of Windows 10 may lack WebView2 Runtime. The installer does not install it automatically; if the app fails to start, install [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) manually.
 

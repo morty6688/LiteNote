@@ -22,11 +22,11 @@
 
 ## `codex/local-main` 维护分支
 
-[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) 是 `morty6688/LiteNote` 的维护分支，包含以下相对[上游 `main`](https://github.com/SeaZhusp/LiteNote/tree/main) 的改动。
+[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) 是 `morty6688/LiteNote` 的维护分支。以下功能和修复已合并到[上游 `main`](https://github.com/SeaZhusp/LiteNote/tree/main)。
 
 - **按优先级自动排序**。在「设置 → 常规」中开启，默认关闭。开启后，完整模式和专注模式中的未完成待办先分为置顶和未置顶两组，置顶组在前，各组内按「紧急 → 重要 → 注意 → 普通」排列。
 - **同级待办拖拽排序**。开启自动排序后，完整模式仍可拖拽调整优先级和置顶状态均相同的待办。启用 WebDAV 后，手动顺序随待办一起同步。[上游 PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
-- **多显示器窗口位置恢复**。恢复窗口时会检查所有显示器的工作区，保留副屏上的可见位置，兼容不同缩放比例。窗口完全离屏时优先移回主屏工作区。[上游 PR #21](https://github.com/SeaZhusp/LiteNote/pull/21)
+- **多显示器窗口位置恢复**。恢复窗口时会检查所有显示器的工作区，保留副屏上的可见位置，兼容不同缩放比例。窗口完全离屏时优先移回主屏工作区。[上游 PR #30](https://github.com/SeaZhusp/LiteNote/pull/30)
 - **保留手动缩矮的窗口尺寸**。重启应用或从专注模式切回完整模式时，会恢复手动调整过的完整模式窗口尺寸。
 - **短窗口内滚动清单下拉菜单**。窗口较矮时，清单列表会在菜单内滚动，底部的「新建清单」入口保持可见。
 - **新待办在提交正文后保存**。输入时先保留为草稿，按 `Enter` 或移开焦点后保存有正文的待办，空白草稿会自动丢弃。使用输入法选字时，回车确认候选词可以继续编辑。
@@ -70,7 +70,7 @@
 
 ### 数据与同步
 
-- **WebDAV 同步** — 内置坚果云预设，启用后每 5 分钟自动同步，也可手动同步。详见 [WebDAV 同步设置](#webdav-同步设置)。
+- **WebDAV 同步** — 内置坚果云预设。启用后每 5 分钟自动同步，亦可手动触发，两种方式都会合并清单、待办与删除记录。每台设备只上传自身的快照。旧备份导入和 Android 配置详见 [WebDAV 同步设置](#webdav-同步设置)。
 - **导出待办** — 一键把当前清单导出为 txt，未完成与已完成分区列出
 
 ### 个性化
@@ -121,7 +121,7 @@ Windows 升级后首次同步时，如果远端已有对应的 `.v2.json` 备份
 
 ## 下载安装
 
-官方安装包见[上游 GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases)。若要使用本分支的改动，请按下方步骤从源码构建 `codex/local-main`。
+官方安装包见[上游 GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases)。要使用维护分支的当前代码，请按下方步骤从源码构建 `codex/local-main`。
 
 > **Windows 用户注意：** 部分精简版 / 企业版 Windows 10 可能缺少 WebView2 运行时。安装包不会自动安装该运行时，若启动失败，请手动安装 [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 

@@ -491,13 +491,13 @@ export function WidgetShell() {
           <TodoList
             locale={locale}
             todos={filteredTodos}
+            autoSortByPriority={autoSortByPriority}
             draft={draftTodo ? {
               text: draftTodo.text,
               readOnly: draftTodo.saving,
               onChange: updateTodoDraft,
               onEnd: commitTodoDraft,
             } : undefined}
-            autoSortByPriority={autoSortByPriority}
             todoView={todoView}
             selectedId={selectedId}
             editingId={editingId}
