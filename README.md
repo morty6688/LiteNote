@@ -22,16 +22,20 @@
 
 ## `codex/local-main` 维护分支
 
-[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) 是 `morty6688/LiteNote` 的维护分支。以下功能和修复已合并到[上游 `main`](https://github.com/SeaZhusp/LiteNote/tree/main)。
+[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) 是 `morty6688/LiteNote` 的维护分支，以[上游 `main`](https://github.com/SeaZhusp/LiteNote/tree/main) 为基准。
 
-- **按优先级自动排序**。在「设置 → 常规」中开启，默认关闭。开启后，完整模式和专注模式中的未完成待办先分为置顶和未置顶两组，置顶组在前，各组内按「紧急 → 重要 → 注意 → 普通」排列。
-- **同级待办拖拽排序**。开启自动排序后，完整模式仍可拖拽调整优先级和置顶状态均相同的待办。启用 WebDAV 后，手动顺序随待办一起同步。[上游 PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
-- **多显示器窗口位置恢复**。恢复窗口时会检查所有显示器的工作区，保留副屏上的可见位置，兼容不同缩放比例。窗口完全离屏时优先移回主屏工作区。[上游 PR #30](https://github.com/SeaZhusp/LiteNote/pull/30)
-- **保留手动缩矮的窗口尺寸**。重启应用或从专注模式切回完整模式时，会恢复手动调整过的完整模式窗口尺寸。
-- **短窗口内滚动清单下拉菜单**。窗口较矮时，清单列表会在菜单内滚动，底部的「新建清单」入口保持可见。
-- **新待办在提交正文后保存**。输入时先保留为草稿，按 `Enter` 或移开焦点后保存有正文的待办，空白草稿会自动丢弃。使用输入法选字时，回车确认候选词可以继续编辑。
-- **WebDAV 多设备双向同步**。自动同步和「立即同步」都会合并清单、待办及删除记录，每台设备只写入自己的快照。启用同步后，Windows 在保存清单或待办改动、从其他应用切回轻签时也会尝试同步。
-- **跨设备同步清单的显示状态**。关闭 Windows 上的清单窗口会把该清单标记为隐藏，从托盘「清单管理」重新打开后会同步为显示。支持同一同步格式的 Android 端也可同步此状态。
+### 差异点
+
+暂无功能差异。
+
+### 已合并
+
+- **多个清单窗口**。可以同时打开多个命名清单，并从托盘创建、显示或删除清单。[上游 PR #26](https://github.com/SeaZhusp/LiteNote/pull/26)
+- **优先级排序**。可按优先级自动排序，并在完整模式下拖拽调整优先级和置顶状态相同的待办。[上游 PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
+- **窗口位置和尺寸恢复**。恢复副屏上的清单窗口位置，并在重启或退出专注模式后保留手动调整的完整模式窗口尺寸。[上游 PR #30](https://github.com/SeaZhusp/LiteNote/pull/30)
+- **WebDAV 多设备双向同步**。按设备保存快照，合并清单、待办及删除记录，支持与兼容的 Android 端同步清单显隐。Windows 保存改动或切回轻签时也会尝试同步。[上游 PR #32](https://github.com/SeaZhusp/LiteNote/pull/32)
+- **新待办草稿**。按 `Enter` 或移开焦点后保存有正文的待办，空白草稿自动丢弃。使用输入法选字时可以继续编辑。[上游 PR #32](https://github.com/SeaZhusp/LiteNote/pull/32)
+- **矮窗口中的清单下拉菜单**。菜单内的清单可以滚动，底部的「新建清单」入口保持可见。[上游 PR #33](https://github.com/SeaZhusp/LiteNote/pull/33)
 
 ## 为什么选择轻签
 

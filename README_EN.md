@@ -22,16 +22,20 @@ Built with Tauri 2 + React
 
 ## The `codex/local-main` branch
 
-[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) is the maintenance branch of `morty6688/LiteNote`. The features and fixes below have been merged into [upstream `main`](https://github.com/SeaZhusp/LiteNote/tree/main).
+[`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) is the maintenance branch of `morty6688/LiteNote`, based on [upstream `main`](https://github.com/SeaZhusp/LiteNote/tree/main).
 
-- **Automatic priority sorting.** Enable it under Settings → General. It is off by default. In both Full and Focus modes, active tasks are grouped by pin status, with pinned tasks first. Each group is sorted from Urgent to Important, Attention, and Normal.
-- **Drag to reorder tasks within a priority group.** With automatic sorting enabled, you can still drag tasks with the same priority and pin status to reorder them in Full mode. When WebDAV is enabled, the manual order syncs with your tasks. [Upstream PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
-- **Multi-monitor window placement.** On restore, the app checks every display's work area, preserving visible window positions on secondary displays even when scaling differs. Fully off-screen windows are moved back, preferably to the primary display. [Upstream PR #30](https://github.com/SeaZhusp/LiteNote/pull/30)
-- **Restore manually shortened windows.** The app restores the manually adjusted Full-mode window size on restart or when returning from Focus mode.
-- **Scrollable list dropdown in short windows.** The list entries scroll inside the dropdown, keeping **New list** visible at the bottom.
-- **Save new tasks after entering text.** A new task stays in draft while you type. Press `Enter` or leave the editor to save it. Empty drafts are discarded. When using an input method, `Enter` can confirm a candidate and let you keep editing.
-- **Two-way WebDAV sync across devices.** Automatic sync and **Sync now** merge lists, tasks, and deletions. Each device writes only its own snapshot. With sync enabled on Windows, LiteNote also attempts to sync after saving list or task changes and when you switch back from another app.
-- **Sync list visibility across devices.** Closing a list window on Windows marks that list as hidden. Reopening it from the tray's **Manage lists** menu syncs it as visible again. Android versions that use the same sync format can also sync this state.
+### Differences
+
+There are currently no functional differences.
+
+### Merged upstream
+
+- **Multiple list windows.** Open several named lists at once and create, show, or delete lists from the system tray. [Upstream PR #26](https://github.com/SeaZhusp/LiteNote/pull/26)
+- **Priority sorting.** Sort tasks automatically by priority and drag to reorder tasks with the same priority and pin status in Full mode. [Upstream PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
+- **Window position and size restore.** Restore list windows on secondary displays and keep manually adjusted Full-mode window sizes on restart or when leaving Focus mode. [Upstream PR #30](https://github.com/SeaZhusp/LiteNote/pull/30)
+- **Two-way WebDAV sync across devices.** Each device publishes its own snapshot, and sync merges lists, tasks, and deletions. Compatible Android versions also sync list visibility. Windows attempts to sync after saving changes or when you switch back to LiteNote. [Upstream PR #32](https://github.com/SeaZhusp/LiteNote/pull/32)
+- **New task drafts.** Press `Enter` or leave the editor to save a task with text. Empty drafts are discarded, and you can keep editing after confirming an input method candidate. [Upstream PR #32](https://github.com/SeaZhusp/LiteNote/pull/32)
+- **List dropdown in short windows.** The list entries scroll inside the dropdown, keeping **New list** visible at the bottom. [Upstream PR #33](https://github.com/SeaZhusp/LiteNote/pull/33)
 
 ## Why LiteNote
 
