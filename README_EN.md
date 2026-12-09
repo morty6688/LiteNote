@@ -27,6 +27,7 @@ Built with Tauri 2 + React
 ### Differences
 
 - **Drag tasks between windows on Windows.** Move active or completed tasks from a Full mode window to another list window. [Upstream PR #36](https://github.com/SeaZhusp/LiteNote/pull/36)
+- **Shortcut conflict fix on Windows.** Focus mode and Always on top shortcuts work in the focused list window. [Upstream PR #38](https://github.com/SeaZhusp/LiteNote/pull/38)
 
 ### Merged upstream
 
