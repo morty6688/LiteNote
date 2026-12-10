@@ -28,6 +28,7 @@
 
 - **Windows 跨窗口拖动待办**。可在完整模式下把进行中或已完成的待办拖到其他清单窗口。[上游 PR #36](https://github.com/SeaZhusp/LiteNote/pull/36)
 - **Windows 快捷键冲突修复**。专注模式和窗口置顶快捷键只在获得焦点的清单窗口生效。[上游 PR #38](https://github.com/SeaZhusp/LiteNote/pull/38)
+- **Windows 优先级外观**。在「设置 → 常规」调整圆环粗细，并为四档优先级选择预设色或自定义颜色。WebDAV 会同步颜色、粗细和恢复默认的操作。[上游 PR #39](https://github.com/SeaZhusp/LiteNote/pull/39)
 
 ### 已合并
 
