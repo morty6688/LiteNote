@@ -24,7 +24,7 @@ jobs:
           npm install --global --allow-scripts=pnpm pnpm@12.9.1
           pnpm install --frozen-lockfile
       - name: Build Windows EXE
-        run: pnpm tauri build --no-bundle -- --locked
+        run: pnpm exec tauri build --no-bundle --no-sign
       - name: Run Rust tests
         run: cargo test --locked --release --lib --features tauri/custom-protocol --manifest-path src-tauri/Cargo.toml
       - uses: actions/upload-artifact@v7
