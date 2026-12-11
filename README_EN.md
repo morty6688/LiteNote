@@ -130,6 +130,8 @@ On the first sync after a Windows upgrade, LiteNote merges in any existing `.v2.
 
 Download official installers from [upstream GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases).
 
+The Windows x64 maintenance release provides a standalone executable. [Maintenance releases](https://github.com/morty6688/LiteNote/releases)
+
 GitHub Actions builds the Windows x64 executable on every push to `codex/local-main` and supports manual runs. Open a successful run, download `LiteNote-Windows-x64-<commit SHA>` from Artifacts, and extract it to run `LiteNote.exe`. [Windows workflow runs](https://github.com/morty6688/LiteNote/actions/workflows/windows.yml)
 
 > **Windows users:** Some enterprise/LTSC editions of Windows 10 may lack WebView2 Runtime. The installer does not install it automatically; if the app fails to start, install [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) manually.

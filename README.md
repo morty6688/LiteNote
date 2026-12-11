@@ -130,6 +130,8 @@ Windows 升级后首次同步时，如果远端已有对应的 `.v2.json` 备份
 
 官方安装包见[上游 GitHub Releases](https://github.com/SeaZhusp/LiteNote/releases)。
 
+Windows x64 维护版提供可直接运行的 EXE。[维护版 Releases](https://github.com/morty6688/LiteNote/releases)
+
 `codex/local-main` 每次推送都会自动构建 Windows x64 版，也可以手动运行工作流。打开一条成功的构建记录，从 Artifacts 下载 `LiteNote-Windows-x64-<提交 SHA>`，解压后运行 `LiteNote.exe`。[Windows 构建记录](https://github.com/morty6688/LiteNote/actions/workflows/windows.yml)
 
 > **Windows 用户注意：** 部分精简版 / 企业版 Windows 10 可能缺少 WebView2 运行时。安装包不会自动安装该运行时，若启动失败，请手动安装 [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
