@@ -29,7 +29,7 @@ Built with Tauri 2 + React
 - **Drag tasks between windows on Windows.** Move active or completed tasks from a Full mode window to another list window. [Upstream PR #36](https://github.com/SeaZhusp/LiteNote/pull/36)
 - **Shortcut conflict fix on Windows.** Focus mode and Always on top shortcuts work in the focused list window. [Upstream PR #38](https://github.com/SeaZhusp/LiteNote/pull/38)
 - **Priority appearance on Windows.** In Settings → General, adjust the ring thickness and choose a preset or custom color for each priority. WebDAV syncs colors, thickness, and resets. [Upstream PR #39](https://github.com/SeaZhusp/LiteNote/pull/39)
-- **Task selection and context menu on Windows.** Clicking the desktop or another window clears the task selection and closes the context menu when LiteNote loses focus. [Upstream PR #40](https://github.com/SeaZhusp/LiteNote/pull/40)
+- **Window focus on Windows.** Clicking the desktop or another window clears the task selection and closes the context menu and the Note & Progress panel when LiteNote loses focus. [Upstream PR #40](https://github.com/SeaZhusp/LiteNote/pull/40)
 
 ### Merged upstream
 
