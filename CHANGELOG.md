@@ -1,0 +1,42 @@
+# Windows 维护版改动历史
+
+[README](README.md) · [English](CHANGELOG_EN.md)
+
+按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2026-12-14，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
+
+## [v1.6.2](https://github.com/morty6688/LiteNote/releases/tag/v1.6.2) · 2026-12-12
+
+| 改动 | 上游 PR | 状态 |
+| --- | --- | --- |
+| 点击桌面或切换窗口时，取消待办选中高亮，收起从行内图标或右键菜单打开的「备注与进度」面板。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 尚未合并 |
+| 窗口失焦时收起顶部清单菜单、移动待办或删除清单时的下拉框、设置下拉框和「稍后提醒」菜单。对话框和提醒窗口保持打开。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 尚未合并 |
+| 新建或重命名清单时，窗口失焦后自动提交非空名称并收起菜单。未填写新清单名称时直接收起，提交失败时保留输入和错误提示。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 尚未合并 |
+
+[完整代码对比](https://github.com/morty6688/LiteNote/compare/v1.6.1...v1.6.2)
+
+## [v1.6.1](https://github.com/morty6688/LiteNote/releases/tag/v1.6.1) · 2026-12-11
+
+这是首个 Windows 维护版，以下改动以上游 v1.6.0 为基准。
+
+| 改动 | 上游 PR | 状态 |
+| --- | --- | --- |
+| 在完整模式下，可将进行中或已完成的待办拖到另一个清单窗口。 | [#36](https://github.com/SeaZhusp/LiteNote/pull/36) | 尚未合并 |
+| 专注模式和置顶快捷键仅在清单窗口获得焦点时生效。修复解绑置顶快捷键后意外触发打印的问题。 | [#38](https://github.com/SeaZhusp/LiteNote/pull/38) | 尚未合并 |
+| 在「设置 → 常规」调整优先级圆环粗细，为四档优先级选择预设色或自定义颜色。WebDAV 同步外观设置和恢复默认的操作。 | [#39](https://github.com/SeaZhusp/LiteNote/pull/39) | 尚未合并 |
+| 固定设置选项卡的点击位置，矮窗口可滚动到设置底部，下拉菜单根据可用空间展开。 | [#39](https://github.com/SeaZhusp/LiteNote/pull/39) | 尚未合并 |
+| 窗口失焦时自动关闭待办右键菜单。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 尚未合并 |
+| 支持按优先级自动排序，也可以拖动置顶状态和优先级相同的待办调整顺序。 | [#28](https://github.com/SeaZhusp/LiteNote/pull/28) | 已合并 · 2026-12-07 |
+| 恢复多显示器上的清单位置，重启或退出专注模式后保留手动调整的窗口尺寸。 | [#30](https://github.com/SeaZhusp/LiteNote/pull/30) | 已合并 · 2026-12-07 |
+| WebDAV 按设备保存快照，双向合并待办、清单和删除记录，并与兼容的 Android 端同步清单显隐。保存改动或切回轻签时尝试同步。 | [#32](https://github.com/SeaZhusp/LiteNote/pull/32) | 已合并 · 2026-12-07 |
+| 新待办在按 Enter 或移开焦点后保存，空白草稿自动丢弃。使用输入法选字时可继续编辑。 | [#32](https://github.com/SeaZhusp/LiteNote/pull/32) | 已合并 · 2026-12-07 |
+| 矮窗口中的清单菜单可以滚动，底部的「新建清单」入口保持可见。 | [#33](https://github.com/SeaZhusp/LiteNote/pull/33) | 已合并 · 2026-12-07 |
+
+多显示器位置修复最初通过 [#21](https://github.com/SeaZhusp/LiteNote/pull/21) 合并，随后由 [#22](https://github.com/SeaZhusp/LiteNote/pull/22) 回退。上表记录的是经 [#30](https://github.com/SeaZhusp/LiteNote/pull/30) 恢复并完善的版本。
+
+[完整代码对比](https://github.com/SeaZhusp/LiteNote/compare/v1.6.0...morty6688:v1.6.1)
+
+## 上游基线 · [v1.6.0](https://github.com/SeaZhusp/LiteNote/releases/tag/v1.6.0) · 2026-12-01
+
+| 改动 | 上游 PR | 状态 |
+| --- | --- | --- |
+| 支持同时打开多个命名清单，可从托盘创建、显示或删除清单。 | [#26](https://github.com/SeaZhusp/LiteNote/pull/26) | 已合并 · 2026-11-30 |

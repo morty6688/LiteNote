@@ -1,0 +1,42 @@
+# Windows maintenance changelog
+
+[README](README_EN.md) · [简体中文](CHANGELOG.md)
+
+Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2026-12-14. Merged means included in upstream `main` and does not imply an upstream release.
+
+## [v1.6.2](https://github.com/morty6688/LiteNote/releases/tag/v1.6.2) · 2026-12-12
+
+| Change | Upstream PR | Status |
+| --- | --- | --- |
+| Clicking the desktop or switching windows clears the task selection and closes the Note & Progress panel, regardless of how it was opened. | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | Open |
+| List, settings and snooze menus close when their window loses focus. This includes list selectors in move and delete dialogs. Dialogs and reminders stay open. | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | Open |
+| When the window loses focus, the list menu closes after a successful rename or creation, or if the new name is blank. Failed saves retain the draft and error message. | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | Open |
+
+[Full changelog](https://github.com/morty6688/LiteNote/compare/v1.6.1...v1.6.2)
+
+## [v1.6.1](https://github.com/morty6688/LiteNote/releases/tag/v1.6.1) · 2026-12-11
+
+First Windows maintenance release, compared with upstream v1.6.0.
+
+| Change | Upstream PR | Status |
+| --- | --- | --- |
+| Drag active or completed tasks from a Full mode window to another list window. | [#36](https://github.com/SeaZhusp/LiteNote/pull/36) | Open |
+| Focus mode and Always on top shortcuts apply only to the focused list window. Clearing the pin shortcut no longer triggers printing. | [#38](https://github.com/SeaZhusp/LiteNote/pull/38) | Open |
+| Adjust ring width and choose preset or custom colors for all four priorities in Settings → General. WebDAV syncs changes and resets. | [#39](https://github.com/SeaZhusp/LiteNote/pull/39) | Open |
+| Settings tabs stay in place. Short windows allow scrolling to the bottom, and dropdowns adapt to available space. | [#39](https://github.com/SeaZhusp/LiteNote/pull/39) | Open |
+| The task context menu closes when its window loses focus. | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | Open |
+| Sort by priority automatically or reorder tasks with the same priority and pin status by dragging. | [#28](https://github.com/SeaZhusp/LiteNote/pull/28) | Merged · 2026-12-07 |
+| Restore list positions across monitors and retain manually adjusted window sizes after restarting or leaving Focus mode. | [#30](https://github.com/SeaZhusp/LiteNote/pull/30) | Merged · 2026-12-07 |
+| WebDAV merges tasks, lists and deletions using per-device snapshots, including list visibility on compatible Android clients. Saving changes or returning to LiteNote triggers a sync attempt. | [#32](https://github.com/SeaZhusp/LiteNote/pull/32) | Merged · 2026-12-07 |
+| New tasks save on Enter or focus loss. Empty drafts are discarded, and choosing an IME candidate keeps the editor open. | [#32](https://github.com/SeaZhusp/LiteNote/pull/32) | Merged · 2026-12-07 |
+| The list menu scrolls in short windows and keeps New list visible. | [#33](https://github.com/SeaZhusp/LiteNote/pull/33) | Merged · 2026-12-07 |
+
+The multi-monitor fix first merged in [#21](https://github.com/SeaZhusp/LiteNote/pull/21) was reverted in [#22](https://github.com/SeaZhusp/LiteNote/pull/22). [#30](https://github.com/SeaZhusp/LiteNote/pull/30) restored and extended it.
+
+[Full changelog](https://github.com/SeaZhusp/LiteNote/compare/v1.6.0...morty6688:v1.6.1)
+
+## Upstream baseline · [v1.6.0](https://github.com/SeaZhusp/LiteNote/releases/tag/v1.6.0) · 2026-12-01
+
+| Change | Upstream PR | Status |
+| --- | --- | --- |
+| Open multiple named lists at once and create, show or delete lists from the system tray. | [#26](https://github.com/SeaZhusp/LiteNote/pull/26) | Merged · 2026-11-30 |

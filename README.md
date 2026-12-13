@@ -24,21 +24,7 @@
 
 [`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) 是 `morty6688/LiteNote` 的维护分支，以[上游 `main`](https://github.com/SeaZhusp/LiteNote/tree/main) 为基准。
 
-### 差异点
-
-- **Windows 跨窗口拖动待办**。可在完整模式下把进行中或已完成的待办拖到其他清单窗口。[上游 PR #36](https://github.com/SeaZhusp/LiteNote/pull/36)
-- **Windows 快捷键冲突修复**。专注模式和窗口置顶快捷键只在获得焦点的清单窗口生效。[上游 PR #38](https://github.com/SeaZhusp/LiteNote/pull/38)
-- **Windows 优先级外观**。在「设置 → 常规」调整圆环粗细，并为四档优先级选择预设色或自定义颜色。WebDAV 会同步颜色、粗细和恢复默认的操作。[上游 PR #39](https://github.com/SeaZhusp/LiteNote/pull/39)
-- **Windows 窗口失焦行为**。点击桌面或其他窗口使 LiteNote 失去焦点时，自动取消待办选中高亮，并收起右键菜单和“备注与进度”面板。清单、设置和“稍后提醒”的下拉菜单也会收起，所在对话框和提醒窗口保持打开。[上游 PR #40](https://github.com/SeaZhusp/LiteNote/pull/40)
-
-### 已合并
-
-- **多个清单窗口**。可以同时打开多个命名清单，并从托盘创建、显示或删除清单。[上游 PR #26](https://github.com/SeaZhusp/LiteNote/pull/26)
-- **优先级排序**。可按优先级自动排序，并在完整模式下拖拽调整优先级和置顶状态相同的待办。[上游 PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
-- **窗口位置和尺寸恢复**。恢复副屏上的清单窗口位置，并在重启或退出专注模式后保留手动调整的完整模式窗口尺寸。[上游 PR #30](https://github.com/SeaZhusp/LiteNote/pull/30)
-- **WebDAV 多设备双向同步**。按设备保存快照，合并清单、待办及删除记录，支持与兼容的 Android 端同步清单显隐。Windows 保存改动或切回轻签时也会尝试同步。[上游 PR #32](https://github.com/SeaZhusp/LiteNote/pull/32)
-- **新待办草稿**。按 `Enter` 或移开焦点后保存有正文的待办，空白草稿自动丢弃。使用输入法选字时可以继续编辑。[上游 PR #32](https://github.com/SeaZhusp/LiteNote/pull/32)
-- **矮窗口中的清单下拉菜单**。菜单内的清单可以滚动，底部的「新建清单」入口保持可见。[上游 PR #33](https://github.com/SeaZhusp/LiteNote/pull/33)
+[版本改动历史与上游合并状态](CHANGELOG.md)
 
 ## 为什么选择轻签
 

@@ -24,21 +24,7 @@ Built with Tauri 2 + React
 
 [`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) is the maintenance branch of `morty6688/LiteNote`, based on [upstream `main`](https://github.com/SeaZhusp/LiteNote/tree/main).
 
-### Differences
-
-- **Drag tasks between windows on Windows.** Move active or completed tasks from a Full mode window to another list window. [Upstream PR #36](https://github.com/SeaZhusp/LiteNote/pull/36)
-- **Shortcut conflict fix on Windows.** Focus mode and Always on top shortcuts work in the focused list window. [Upstream PR #38](https://github.com/SeaZhusp/LiteNote/pull/38)
-- **Priority appearance on Windows.** In Settings → General, adjust the ring thickness and choose a preset or custom color for each priority. WebDAV syncs colors, thickness, and resets. [Upstream PR #39](https://github.com/SeaZhusp/LiteNote/pull/39)
-- **Window focus on Windows.** Clicking the desktop or another window clears the task selection and closes the context menu and the Note & Progress panel when LiteNote loses focus. List, settings, and snooze dropdowns also close while their dialogs and reminders stay open. [Upstream PR #40](https://github.com/SeaZhusp/LiteNote/pull/40)
-
-### Merged upstream
-
-- **Multiple list windows.** Open several named lists at once and create, show, or delete lists from the system tray. [Upstream PR #26](https://github.com/SeaZhusp/LiteNote/pull/26)
-- **Priority sorting.** Sort tasks automatically by priority and drag to reorder tasks with the same priority and pin status in Full mode. [Upstream PR #28](https://github.com/SeaZhusp/LiteNote/pull/28)
-- **Window position and size restore.** Restore list windows on secondary displays and keep manually adjusted Full-mode window sizes on restart or when leaving Focus mode. [Upstream PR #30](https://github.com/SeaZhusp/LiteNote/pull/30)
-- **Two-way WebDAV sync across devices.** Each device publishes its own snapshot, and sync merges lists, tasks, and deletions. Compatible Android versions also sync list visibility. Windows attempts to sync after saving changes or when you switch back to LiteNote. [Upstream PR #32](https://github.com/SeaZhusp/LiteNote/pull/32)
-- **New task drafts.** Press `Enter` or leave the editor to save a task with text. Empty drafts are discarded, and you can keep editing after confirming an input method candidate. [Upstream PR #32](https://github.com/SeaZhusp/LiteNote/pull/32)
-- **List dropdown in short windows.** The list entries scroll inside the dropdown, keeping **New list** visible at the bottom. [Upstream PR #33](https://github.com/SeaZhusp/LiteNote/pull/33)
+[Version history and upstream merge status](CHANGELOG_EN.md)
 
 ## Why LiteNote
 
