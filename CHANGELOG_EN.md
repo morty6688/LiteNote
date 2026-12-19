@@ -4,6 +4,10 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2026-12-14. Merged means included in upstream `main` and does not imply an upstream release.
 
+## [v1.6.3](https://github.com/morty6688/LiteNote/releases/tag/v1.6.3) · 2026-12-20
+
+- Priority sorting now applies to completed tasks. Each group shows the most recent day first, then higher priority within each day, then later completion times. Turn it off to sort by completion time alone.
+
 ## [v1.6.2](https://github.com/morty6688/LiteNote/releases/tag/v1.6.2) · 2026-12-12
 
 | Change | Upstream PR | Status |

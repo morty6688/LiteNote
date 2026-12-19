@@ -32,7 +32,7 @@ export type CompletedBucketId =
 
 export interface CompletedBucket {
   id: CompletedBucketId;
-  /** 桶内待办（已完成，按完成时间倒序） */
+  /** 同一天内可按优先级排序，同级按完成时间倒序。 */
   items: TodoItem[];
 }
 
@@ -43,11 +43,23 @@ const DAY = 86_400_000;
  * 顺序：今天 → 近 3 天 → 近 7 天 → 近 30 天 → 30 天前。
  * completedTime 为空（历史数据）时回退到 updateTime。
  */
-function effectiveCompletedTime(todo: TodoItem): number {
+export function effectiveCompletedTime(todo: TodoItem): number {
   return todo.completedTime > 0 ? todo.completedTime : todo.updateTime;
 }
 
-export function bucketCompletedByTime(list: TodoItem[]): CompletedBucket[] {
+function compareCompleted(a: TodoItem, b: TodoItem, byPriority: boolean): number {
+  const at = effectiveCompletedTime(a);
+  const bt = effectiveCompletedTime(b);
+  if (byPriority) {
+    const day = new Date(bt).setHours(0, 0, 0, 0) - new Date(at).setHours(0, 0, 0, 0);
+    if (day) return day;
+    const priority = TODO_COLOR_IMPORTANCE_ORDER.indexOf(b.colorId) - TODO_COLOR_IMPORTANCE_ORDER.indexOf(a.colorId);
+    if (priority) return priority;
+  }
+  return bt - at || a.id.localeCompare(b.id);
+}
+
+export function bucketCompletedByTime(list: TodoItem[], byPriority = false): CompletedBucket[] {
   const now = Date.now();
   const startOfToday = new Date();
   startOfToday.setHours(0, 0, 0, 0);
@@ -86,8 +98,6 @@ export function bucketCompletedByTime(list: TodoItem[]): CompletedBucket[] {
     ] as const
   ).map(([id, items]) => ({
     id,
-    items: [...items].sort(
-      (a, b) => effectiveCompletedTime(b) - effectiveCompletedTime(a),
-    ),
+    items: items.sort((a, b) => compareCompleted(a, b, byPriority)),
   }));
 }

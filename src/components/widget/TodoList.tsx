@@ -5,7 +5,7 @@ import {
 } from "@dnd-kit/sortable";
 import type { Locale } from "@/i18n";
 import { t } from "@/i18n";
-import { sortTodos, bucketCompletedByTime } from "@/lib/todoSort";
+import { sortTodos, bucketCompletedByTime, effectiveCompletedTime } from "@/lib/todoSort";
 import { FOCUS_MAX_LIST_HEIGHT } from "@/lib/focusWindowSize";
 import type { TodoItem } from "@/types/todo";
 import { TodoRow, TodoTextEditor } from "./TodoRow";
@@ -66,27 +66,26 @@ export function TodoList({
   openNoteForId = null,
   onOpenNote,
 }: TodoListProps) {
-  const { activeSorted, completedSorted, activeIds, completedBuckets } = useMemo(() => {
+  const { activeSorted, hasCompleted, activeIds, completedBuckets } = useMemo(() => {
     const active = todos.filter((x) => !x.completed);
     let done = todos.filter((x) => x.completed);
-    // completedTime 为空（历史数据）时回退到 updateTime
-    const effCt = (x: TodoItem) => (x.completedTime > 0 ? x.completedTime : x.updateTime);
     // 叠加周日历选中日期：已完成视图按完成时间落在当天过滤
     if (selectedDate !== null) {
       const start = new Date(selectedDate);
       start.setHours(0, 0, 0, 0);
       const dayStart = start.getTime();
-      const dayEnd = dayStart + 86_399_999;
-      done = done.filter(
-        (x) => effCt(x) >= dayStart && effCt(x) <= dayEnd,
-      );
+      const nextDay = start.setDate(start.getDate() + 1);
+      done = done.filter((x) => {
+        const time = effectiveCompletedTime(x);
+        return time >= dayStart && time < nextDay;
+      });
     }
     const activeSorted = sortTodos(active, autoSortByPriority);
     return {
       activeSorted,
-      completedSorted: sortTodos(done),
+      hasCompleted: done.length > 0,
       activeIds: activeSorted.map((x) => x.id),
-      completedBuckets: bucketCompletedByTime(done),
+      completedBuckets: bucketCompletedByTime(done, autoSortByPriority),
     };
   }, [todos, selectedDate, autoSortByPriority]);
 
@@ -227,7 +226,7 @@ export function TodoList({
           </SortableContext>
         ) : !draft && (
           <div className={emptyCenter} style={emptyStyle}>
-            {completedSorted.length > 0
+            {hasCompleted
               ? t(locale, "emptyNoActive")
               : emptyHint}
           </div>
