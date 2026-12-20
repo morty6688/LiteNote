@@ -922,6 +922,8 @@ export function SettingsModal({
   const mk = (key: MessageKey) => t(locale, key);
   const overlayRef = useRef<HTMLDivElement>(null);
   const [tab, setTab] = useState<SettingsTab>("general");
+  const weekly = useSettingsStore((s) => s.groupCompletedByWeek);
+  const setWeekly = useSettingsStore((s) => s.setGroupCompletedByWeek);
   // 选择本地图片 → 复制到应用数据目录 → 存路径（避免大图写入设置字段）
   const handleChooseBg = useCallback(async () => {
     try {
@@ -1116,6 +1118,7 @@ export function SettingsModal({
             onChange={(v) => onSetWeekCalendarCollapsed(!v)}
             label={mk("showWeekCalendarSection")}
           />
+          <Switch checked={weekly} onChange={setWeekly} label={mk("groupCompletedByWeek")} />
           <div>
             <Switch
               checked={autoSortByPriority}
@@ -1123,7 +1126,7 @@ export function SettingsModal({
               label={mk("autoSortByPriority")}
             />
             <p className="mt-1 text-xs" style={{ color: "var(--ln-settings-text-secondary)" }}>
-              {mk("autoSortByPriorityHint")}
+              {mk(weekly ? "weeklyPriorityHint" : "autoSortByPriorityHint")}
             </p>
           </div>
           <Switch

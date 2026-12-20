@@ -5,7 +5,8 @@ import {
 } from "@dnd-kit/sortable";
 import type { Locale } from "@/i18n";
 import { t } from "@/i18n";
-import { sortTodos, bucketCompletedByTime, effectiveCompletedTime } from "@/lib/todoSort";
+import { useSettingsStore } from "@/stores/settingsStore";
+import { bucketCompletedByWeek, sortTodos, bucketCompletedByTime, effectiveCompletedTime } from "@/lib/todoSort";
 import { FOCUS_MAX_LIST_HEIGHT } from "@/lib/focusWindowSize";
 import type { TodoItem } from "@/types/todo";
 import { TodoRow, TodoTextEditor } from "./TodoRow";
@@ -66,6 +67,7 @@ export function TodoList({
   openNoteForId = null,
   onOpenNote,
 }: TodoListProps) {
+  const weekly = useSettingsStore((s) => s.groupCompletedByWeek);
   const { activeSorted, hasCompleted, activeIds, completedBuckets } = useMemo(() => {
     const active = todos.filter((x) => !x.completed);
     let done = todos.filter((x) => x.completed);
@@ -85,9 +87,9 @@ export function TodoList({
       activeSorted,
       hasCompleted: done.length > 0,
       activeIds: activeSorted.map((x) => x.id),
-      completedBuckets: bucketCompletedByTime(done, autoSortByPriority),
+      completedBuckets: weekly ? bucketCompletedByWeek(done, autoSortByPriority) : bucketCompletedByTime(done, autoSortByPriority),
     };
-  }, [todos, selectedDate, autoSortByPriority]);
+  }, [todos, selectedDate, autoSortByPriority, weekly]);
 
   // 已完成视图：分组折叠态（默认全部展开）
   const [collapsedBuckets, setCollapsedBuckets] = useState<
@@ -188,7 +190,7 @@ export function TodoList({
                   }
                 >
                   <span>
-                    {bucketTitles[bucket.id]} ({bucket.items.length})
+                    {"title" in bucket ? bucket.title : bucketTitles[bucket.id]} ({bucket.items.length})
                   </span>
                   <span
                     className="text-xs"

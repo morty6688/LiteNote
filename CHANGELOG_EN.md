@@ -4,6 +4,10 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2026-12-14. Merged means included in upstream `main` and does not imply an upstream release.
 
+## [v1.6.4](https://github.com/morty6688/LiteNote/releases/tag/v1.6.4) · 2026-12-20
+
+- Group completed tasks by week is enabled by default. Weeks run Monday through Sunday, newest first. With priority sorting on, each week is sorted by priority, then by most recent completion. With it off, completion time alone determines the order within each week.
+
 ## [v1.6.3](https://github.com/morty6688/LiteNote/releases/tag/v1.6.3) · 2026-12-20
 
 - Priority sorting now applies to completed tasks. Each group shows the most recent day first, then higher priority within each day, then later completion times. Turn it off to sort by completion time alone.
