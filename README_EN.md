@@ -48,6 +48,7 @@ Most to-do apps pile on features and grow heavy — not ideal for a sticky-on-de
 ### Views & efficiency
 
 - Group completed tasks by week is enabled by default. Weeks run Monday through Sunday, newest first. With priority sorting on, each week is sorted by priority, then by most recent completion. With it off, completion time alone determines the order within each week. Turn weekly grouping off in Settings → General to restore Today, last 3 days, last 7 days, last 30 days and older.
+- The weekly grouping switch explains how completed tasks are sorted by week or by day. The priority sorting switch explains how to reorder active tasks.
 - **Week calendar** — A Monday–Sunday bar with week navigation and click-to-filter. Red dots mark due tasks; orange dots mark overdue ones
 - **Drag & drop** — Reorder tasks, or drag a task onto a calendar day to set its due date (recurring tasks cannot be dropped onto the calendar)
 - **Copy & move** — Copy a task to a specific date or move it to another list from the context menu. On Windows, drag an active or completed task from a Full mode window and release it over the highlighted list window. Press `Esc` or release outside the list windows to cancel.

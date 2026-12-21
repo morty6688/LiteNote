@@ -4,6 +4,10 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2026-12-14. Merged means included in upstream `main` and does not imply an upstream release.
 
+## Unreleased
+
+- The weekly grouping switch explains how completed tasks are sorted by week or by day. The priority sorting switch explains how to reorder active tasks. [#41](https://github.com/SeaZhusp/LiteNote/pull/41)
+
 ## [v1.6.4](https://github.com/morty6688/LiteNote/releases/tag/v1.6.4) · 2026-12-20
 
 - Group completed tasks by week is enabled by default. Weeks run Monday through Sunday, newest first. With priority sorting on, each week is sorted by priority, then by most recent completion. With it off, completion time alone determines the order within each week.
