@@ -2,27 +2,35 @@
 
 [README](README.md) · [English](CHANGELOG_EN.md)
 
-按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2026-12-14，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
+按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2026-12-21，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
 
 ## 未发布
 
 - 「已完成按周分组」下方根据开关状态说明按周或按天排序的规则。「按优先级自动排序」下方始终说明进行中待办的置顶和拖动规则。 [#41](https://github.com/SeaZhusp/LiteNote/pull/41)
+- 修复重启后从顶部菜单恢复隐藏清单时可能卡住的问题。顶部菜单和托盘恢复清单时会尽量避开挡住标题栏的其他清单。
+- 托盘「退出」直接请求关闭应用，无需等待后台窗口操作。
+- 清单编辑、提醒操作、置顶和专注模式在后台读写数据库。等待写锁时仍可操作其他窗口和托盘。背景图片的文件操作和编码也移到后台。
+- 每张清单独立处理显示和隐藏请求，窗口操作最多等待 15 秒。合并重复的托盘刷新，窗口位置和大小改在正常退出时统一保存。
 
 ## [v1.6.4](https://github.com/morty6688/LiteNote/releases/tag/v1.6.4) · 2026-12-20
 
 - 设置中的「已完成按周分组」默认开启，每周从周一到周日，最近一周在前。开启优先级排序后，整周按优先级从高到低排列，同级按完成时间倒序。关闭优先级排序后，组内只按完成时间倒序。
 
+已合并 · 2026-12-21 · [#41](https://github.com/SeaZhusp/LiteNote/pull/41)
+
 ## [v1.6.3](https://github.com/morty6688/LiteNote/releases/tag/v1.6.3) · 2026-12-20
 
 - 已完成列表也支持「按优先级自动排序」。各时间组内最近完成的日期在前，同一天内优先级高的在前，同级按完成时间倒序。关闭后仅按完成时间倒序。
+
+已合并 · 2026-12-21 · [#41](https://github.com/SeaZhusp/LiteNote/pull/41)
 
 ## [v1.6.2](https://github.com/morty6688/LiteNote/releases/tag/v1.6.2) · 2026-12-12
 
 | 改动 | 上游 PR | 状态 |
 | --- | --- | --- |
-| 点击桌面或切换窗口时，取消待办选中高亮，收起从行内图标或右键菜单打开的「备注与进度」面板。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 尚未合并 |
-| 窗口失焦时收起顶部清单菜单、移动待办或删除清单时的下拉框、设置下拉框和「稍后提醒」菜单。对话框和提醒窗口保持打开。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 尚未合并 |
-| 新建或重命名清单时，窗口失焦后自动提交非空名称并收起菜单。未填写新清单名称时直接收起，提交失败时保留输入和错误提示。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 尚未合并 |
+| 点击桌面或切换窗口时，取消待办选中高亮，收起从行内图标或右键菜单打开的「备注与进度」面板。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 已合并 · 2026-12-21 |
+| 窗口失焦时收起顶部清单菜单、移动待办或删除清单时的下拉框、设置下拉框和「稍后提醒」菜单。对话框和提醒窗口保持打开。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 已合并 · 2026-12-21 |
+| 新建或重命名清单时，窗口失焦后自动提交非空名称并收起菜单。未填写新清单名称时直接收起，提交失败时保留输入和错误提示。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 已合并 · 2026-12-21 |
 
 [完整代码对比](https://github.com/morty6688/LiteNote/compare/v1.6.1...v1.6.2)
 
@@ -32,11 +40,11 @@
 
 | 改动 | 上游 PR | 状态 |
 | --- | --- | --- |
-| 在完整模式下，可将进行中或已完成的待办拖到另一个清单窗口。 | [#36](https://github.com/SeaZhusp/LiteNote/pull/36) | 尚未合并 |
-| 专注模式和置顶快捷键仅在清单窗口获得焦点时生效。修复解绑置顶快捷键后意外触发打印的问题。 | [#38](https://github.com/SeaZhusp/LiteNote/pull/38) | 尚未合并 |
-| 在「设置 → 常规」调整优先级圆环粗细，为四档优先级选择预设色或自定义颜色。WebDAV 同步外观设置和恢复默认的操作。 | [#39](https://github.com/SeaZhusp/LiteNote/pull/39) | 尚未合并 |
-| 固定设置选项卡的点击位置，矮窗口可滚动到设置底部，下拉菜单根据可用空间展开。 | [#39](https://github.com/SeaZhusp/LiteNote/pull/39) | 尚未合并 |
-| 窗口失焦时自动关闭待办右键菜单。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 尚未合并 |
+| 在完整模式下，可将进行中或已完成的待办拖到另一个清单窗口。 | [#36](https://github.com/SeaZhusp/LiteNote/pull/36) | 已合并 · 2026-12-21 |
+| 专注模式和置顶快捷键仅在清单窗口获得焦点时生效。修复解绑置顶快捷键后意外触发打印的问题。 | [#38](https://github.com/SeaZhusp/LiteNote/pull/38) | 已合并 · 2026-12-21 |
+| 在「设置 → 常规」调整优先级圆环粗细，为四档优先级选择预设色或自定义颜色。WebDAV 同步外观设置和恢复默认的操作。 | [#39](https://github.com/SeaZhusp/LiteNote/pull/39) | 已合并 · 2026-12-21 |
+| 固定设置选项卡的点击位置，矮窗口可滚动到设置底部，下拉菜单根据可用空间展开。 | [#39](https://github.com/SeaZhusp/LiteNote/pull/39) | 已合并 · 2026-12-21 |
+| 窗口失焦时自动关闭待办右键菜单。 | [#40](https://github.com/SeaZhusp/LiteNote/pull/40) | 已合并 · 2026-12-21 |
 | 支持按优先级自动排序，也可以拖动置顶状态和优先级相同的待办调整顺序。 | [#28](https://github.com/SeaZhusp/LiteNote/pull/28) | 已合并 · 2026-12-07 |
 | 恢复多显示器上的清单位置，重启或退出专注模式后保留手动调整的窗口尺寸。 | [#30](https://github.com/SeaZhusp/LiteNote/pull/30) | 已合并 · 2026-12-07 |
 | WebDAV 按设备保存快照，双向合并待办、清单和删除记录，并与兼容的 Android 端同步清单显隐。保存改动或切回轻签时尝试同步。 | [#32](https://github.com/SeaZhusp/LiteNote/pull/32) | 已合并 · 2026-12-07 |

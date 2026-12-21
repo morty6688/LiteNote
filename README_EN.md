@@ -56,8 +56,8 @@ Most to-do apps pile on features and grow heavy — not ideal for a sticky-on-de
 
 ### Lists & windows
 
-- **Multiple desktop lists** — Click the list name at the top left to open a dropdown: switch lists, rename inline, or delete. Deleting an empty list only needs confirmation; deleting a list with tasks asks for a destination list. The tray's **Manage lists** menu can also create, show and delete lists
-- **Window restore** — Visible list windows and their positions are restored on restart; off-screen windows are moved back into view
+- **Multiple desktop lists** — Click the list name at the top left to open a dropdown: switch lists, rename inline, or delete. Deleting an empty list only needs confirmation; deleting a list with tasks asks for a destination list. The tray's **Manage lists** menu can also create, show and delete lists. When you restore a hidden list from either menu, LiteNote looks for a nearby position if another list covers its title.
+- **Window restore** — LiteNote remembers visibility for each list and saves window positions and sizes on normal exit. On restart, it restores visible lists and moves off-screen windows back into view.
 - **System tray** — Single or double click the tray icon to show windows. The tray menu offers show windows, list management, Focus / Full mode, always-on-top and quit. On macOS, reopening the app also restores windows
 - **Desktop widget experience** — Borderless transparent panel with frosted glass, adjustable opacity, always-on-top, window lock to prevent accidental dragging, and hide-to-tray on close
 - **Clock & lunar date** — Large clock with lunar date, date and weekday; collapsed by default, enabled in Settings
