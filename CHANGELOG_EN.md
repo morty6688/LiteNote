@@ -4,13 +4,16 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2026-12-21. Merged means included in upstream `main` and does not imply an upstream release.
 
-## Unreleased
+## [v1.6.5](https://github.com/morty6688/LiteNote/releases/tag/v1.6.5) · 2026-12-21
 
 - The weekly grouping switch explains how completed tasks are sorted by week or by day. The priority sorting switch explains how to reorder active tasks. [#41](https://github.com/SeaZhusp/LiteNote/pull/41)
 - Fixed a possible hang when reopening a hidden list from the top menu after restarting LiteNote. Both the top menu and tray now try to place the restored title bar clear of other lists.
 - The tray Quit command now requests shutdown directly without waiting for queued window operations.
 - List edits, reminders, pinning and focus mode now access the database in the background. Other windows and the tray remain responsive while a write waits for a lock. Wallpaper file operations and encoding also run in the background.
 - Each list handles its own visibility requests with a 15-second wait limit. LiteNote combines repeated tray refreshes and saves window positions and sizes on normal exit.
+- The two sorting hints now use the same settings text color in dark and glass themes.
+
+Upstream fixes [#42](https://github.com/SeaZhusp/LiteNote/pull/42) · [Full Changelog](https://github.com/morty6688/LiteNote/compare/v1.6.4...v1.6.5)
 
 ## [v1.6.4](https://github.com/morty6688/LiteNote/releases/tag/v1.6.4) · 2026-12-20
 
