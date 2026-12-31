@@ -6,7 +6,7 @@ Changes are grouped by release of `codex/local-main`. Upstream status was checke
 
 ## Unreleased
 
-- Windows list windows snap to adjacent edges and match sizes on drop. Focus mode keeps its own size. Hold Alt to bypass snapping. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Resize nearby Windows lists to snap width and height independently. Moving a list only aligns its position. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 

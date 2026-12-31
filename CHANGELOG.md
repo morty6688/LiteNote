@@ -6,7 +6,7 @@
 
 ## 未发布
 
-- Windows 清单窗口支持四边吸附并自动匹配宽高。涉及专注模式时仅对齐位置，按住 Alt 松手可跳过吸附。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Windows 清单缩放时，宽、高分别吸附附近清单的对应尺寸。拖动标题栏只对齐位置。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 

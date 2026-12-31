@@ -53,7 +53,7 @@ Most to-do apps pile on features and grow heavy — not ideal for a sticky-on-de
 - **Week calendar** — A Monday–Sunday bar with week navigation and click-to-filter. Red dots mark due tasks; orange dots mark overdue ones
 - **Drag & drop** — Reorder tasks, or drag a task onto a calendar day to set its due date (recurring tasks cannot be dropped onto the calendar)
 - **Copy & move** — Copy a task to a specific date or move it to another list from the context menu. On Windows, drag an active or completed task from a Full mode window and release it over the highlighted list window. Press `Esc` or release outside the list windows to cancel.
-- **Window snapping on Windows** — Drag a list by its title bar and release within 16 logical pixels of another list’s edge. Overlap at least half the shorter edge. The moved window aligns and matches the other window’s size. If either is in Focus mode, only the position changes. Hold Alt when releasing to skip snapping. Snapping skips positions outside the work area or over a third list.
+- **Window snapping on Windows** — Resize a list within 128 logical pixels of another list. The width or height matches when the difference is at most 12 logical pixels. Drag a corner to match both independently. Focus mode skips size matching. Dragging the title bar only aligns positions when edges are within 16 logical pixels and overlap by at least half the shorter edge. Hold Alt while dragging to bypass snapping.
 - **Focus mode** — A minimal floating window showing only active tasks, with automatic height adjustment; switch back to full mode anytime
 
 ### Lists & windows
