@@ -6,7 +6,7 @@
 
 ## 未发布
 
-- Windows 清单缩放时，宽、高分别吸附附近清单的对应尺寸。拖动标题栏只对齐位置。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Windows 清单缩放时，宽、高分别吸附附近清单的对应尺寸。宽度匹配时两张清单底边显示横线，高度匹配时右边显示竖线。松手或脱开后参考线消失。拖动标题栏只对齐位置。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 

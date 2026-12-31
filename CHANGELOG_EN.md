@@ -6,7 +6,7 @@ Changes are grouped by release of `codex/local-main`. Upstream status was checke
 
 ## Unreleased
 
-- Resize nearby Windows lists to snap width and height independently. Moving a list only aligns its position. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Resize nearby Windows lists to snap width and height independently. Matching widths show a line along the bottom of both windows. Matching heights highlight the right edges. Guides disappear on release. Moving a list only aligns its position. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 
