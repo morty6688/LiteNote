@@ -6,7 +6,7 @@
 
 ## 未发布
 
-- 拖动清单标题栏时，参考线实时预览对齐位置和贴合处。松手后贴靠，拖远或取消时参考线消失。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Windows 清单支持智能排列。拖动标题栏时，根据附近清单的行列和间距预览位置与尺寸，减少候选位置之间的跳动。松手后只调整当前清单。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 

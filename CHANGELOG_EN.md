@@ -6,7 +6,7 @@ Changes are grouped by release of `codex/local-main`. Upstream status was checke
 
 ## Unreleased
 
-- Drag a list by its title bar to preview edge alignment and the join between windows. Release to snap, or drag away to hide the guides. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Smart Windows layout previews the position and size of the dragged list using nearby rows, columns and spacing. It keeps other windows in place and reduces switching between similar targets. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 
