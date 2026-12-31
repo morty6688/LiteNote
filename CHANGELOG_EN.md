@@ -4,6 +4,10 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2027-01-01. Merged means included in upstream `main` and does not imply an upstream release.
 
+## Unreleased
+
+- Drag a list by its title bar to preview edge alignment and the join between windows. Release to snap, or drag away to hide the guides. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 
 - On Windows, drag a list edge to align it with the corresponding edge of a nearby list. A guide spans both windows. Dragging the title bar only changes position. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)

@@ -4,6 +4,10 @@
 
 按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2027-01-01，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
 
+## 未发布
+
+- 拖动清单标题栏时，参考线实时预览对齐位置和贴合处。松手后贴靠，拖远或取消时参考线消失。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 
 - Windows 清单缩放时按同侧边缘的屏幕坐标对齐，参考线贯穿两张清单。拖动标题栏只对齐位置。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
