@@ -6,7 +6,7 @@ Changes are grouped by release of `codex/local-main`. Upstream status was checke
 
 ## Unreleased
 
-- Resize nearby Windows lists to snap width and height independently. Matching heights highlight the bottom edges of both windows. Matching widths highlight the right edges. Guides disappear on release. Moving a list only aligns its position. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- On Windows, drag a list edge to align it with the corresponding edge of a nearby list. A guide spans both windows. Dragging the title bar only changes position. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 
