@@ -6,7 +6,7 @@ Changes are grouped by release of `codex/local-main`. Upstream status was checke
 
 ## Unreleased
 
-- Windows drag guides align edges and centers and mark equal spacing between three lists. Moving a list preserves its size and leaves spacing freely adjustable. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Blue guides align window edges and centers. Pink labels display nearby gaps while dragging, with gentle snapping near equal spacing. Moving a list preserves its size and leaves spacing freely adjustable. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 

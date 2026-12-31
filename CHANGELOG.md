@@ -6,7 +6,7 @@
 
 ## 未发布
 
-- Windows 上拖动清单时保留原尺寸，支持边缘和中心线对齐。三张清单接近等距时显示两段间距，其他位置可自由摆放。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Windows 上拖动清单时保留原尺寸，支持边缘和中心线对齐。蓝色参考线提示对齐，粉色数字实时显示相邻间距，接近等距时轻微吸附。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 
