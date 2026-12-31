@@ -2,13 +2,15 @@
 
 [README](README_EN.md) · [简体中文](CHANGELOG.md)
 
-Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2026-12-31. Merged means included in upstream `main` and does not imply an upstream release.
+Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2027-01-01. Merged means included in upstream `main` and does not imply an upstream release.
 
-## Unreleased
+## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 
 - Choose a progress color or follow task priorities, adjust fill opacity, preview changes and restore defaults. The default is blue with 16% fill opacity.
 - Task actions take no space until hover or keyboard navigation. Adjust progress from the context menu and see it on the row in both views. [#34](https://github.com/SeaZhusp/LiteNote/issues/34)
 - Synced upstream [#43](https://github.com/SeaZhusp/LiteNote/pull/43). Text exports use the last update time to display and sort completed tasks without a recorded completion time.
+
+Upstream PR [#44](https://github.com/SeaZhusp/LiteNote/pull/44) · [Full Changelog](https://github.com/morty6688/LiteNote/compare/v1.6.5...v1.6.6)
 
 ## [v1.6.5](https://github.com/morty6688/LiteNote/releases/tag/v1.6.5) · 2026-12-21
 
