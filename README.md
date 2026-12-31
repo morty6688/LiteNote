@@ -24,6 +24,8 @@
 
 [`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) 是 `morty6688/LiteNote` 的维护分支，以[上游 `main`](https://github.com/SeaZhusp/LiteNote/tree/main) 为基准。
 
+打开「关于轻签」可查看本版维护者，并访问维护分支和上游项目。
+
 [版本改动历史与上游合并状态](CHANGELOG.md)
 
 ## 为什么选择轻签

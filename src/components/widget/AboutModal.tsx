@@ -66,6 +66,11 @@ export function AboutModal({ open, locale, onClose }: AboutModalProps) {
               ? "轻量本地待办便签工具，数据存于本机，透明面板常驻桌面。"
               : "Lightweight local to-do note widget. Your data stays on your machine."}
           </p>
+          <p className="mt-2 text-sm leading-relaxed" style={{ color: "var(--ln-theme-text-secondary)" }}>
+            {isZh
+              ? "此版本由 morty6688 基于 SeaZhusp 的轻签项目维护。"
+              : "This build is maintained by morty6688 and is based on LiteNote by SeaZhusp."}
+          </p>
         </Section>
 
         <Section title={isZh ? "联系与关注" : "Contact & Follow"}>
@@ -82,8 +87,14 @@ export function AboutModal({ open, locale, onClose }: AboutModalProps) {
           <div className="space-y-1">
             <IconLinkRow
               icon={<GitHubIcon />}
-              label="GitHub"
-              desc={isZh ? "欢迎 Star & Issue，一起完善轻签！" : "Star & Issue are welcome!"}
+              label={isZh ? "维护分支" : "Maintenance branch"}
+              desc="codex/local-main"
+              href="https://github.com/morty6688/LiteNote/tree/codex/local-main"
+            />
+            <IconLinkRow
+              icon={<GitHubIcon />}
+              label={isZh ? "上游项目" : "Upstream project"}
+              desc="SeaZhusp/LiteNote"
               href="https://github.com/SeaZhusp/LiteNote"
             />
           </div>
@@ -96,7 +107,7 @@ export function AboutModal({ open, locale, onClose }: AboutModalProps) {
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <div className="mb-5">
+    <div className="mb-5 last:mb-0">
       <h3 className="text-xs font-medium mb-2.5" style={{ color: "var(--ln-theme-text-muted)" }}>{title}</h3>
       {children}
     </div>

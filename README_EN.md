@@ -24,6 +24,8 @@ Built with Tauri 2 + React
 
 [`codex/local-main`](https://github.com/morty6688/LiteNote/tree/codex/local-main) is the maintenance branch of `morty6688/LiteNote`, based on [upstream `main`](https://github.com/SeaZhusp/LiteNote/tree/main).
 
+Open **About LiteNote** to see who maintains this build and visit the maintenance branch or the upstream project.
+
 [Version history and upstream merge status](CHANGELOG_EN.md)
 
 ## Why LiteNote

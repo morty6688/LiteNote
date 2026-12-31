@@ -4,6 +4,10 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2027-01-01. Merged means included in upstream `main` and does not imply an upstream release.
 
+## Unreleased
+
+- About LiteNote identifies the maintainer and links to the maintenance branch and upstream project.
+
 ## [v1.6.8](https://github.com/morty6688/LiteNote/releases/tag/v1.6.8) · 2027-01-01
 
 - Dragging now shows blue edge and center guides in real time. Each axis snaps independently within 5 logical pixels. Lists keep their size.
