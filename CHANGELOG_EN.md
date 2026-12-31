@@ -4,6 +4,10 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2027-01-01. Merged means included in upstream `main` and does not imply an upstream release.
 
+## Unreleased
+
+- Windows list windows snap to adjacent edges and match sizes on drop. Focus mode keeps its own size. Hold Alt to bypass snapping. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 
 - Choose a progress color or follow task priorities, adjust fill opacity, preview changes and restore defaults. The default is blue with 16% fill opacity.

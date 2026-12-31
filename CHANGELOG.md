@@ -4,6 +4,10 @@
 
 按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2027-01-01，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
 
+## 未发布
+
+- Windows 清单窗口支持四边吸附并自动匹配宽高。涉及专注模式时仅对齐位置，按住 Alt 松手可跳过吸附。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 
 - 进度条支持自定义颜色、跟随优先级和调节背景不透明度，提供实时预览和恢复默认。默认蓝色，背景不透明度为 16%。
