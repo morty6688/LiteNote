@@ -2,7 +2,12 @@
 
 [README](README.md) · [English](CHANGELOG_EN.md)
 
-按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2026-12-21，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
+按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2026-12-31，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
+
+## 未发布
+
+- 备注和删除按钮默认不占位，悬停或键盘导航时显示。右键菜单顶部可调进度，普通和专注模式均显示进度条。[#34](https://github.com/SeaZhusp/LiteNote/issues/34)
+- 同步上游 [#43](https://github.com/SeaZhusp/LiteNote/pull/43)。文本导出时，缺少完成时间的已完成待办按更新时间显示和排序。
 
 ## [v1.6.5](https://github.com/morty6688/LiteNote/releases/tag/v1.6.5) · 2026-12-21
 
@@ -13,7 +18,7 @@
 - 每张清单独立处理显示和隐藏请求，窗口操作最多等待 15 秒。合并重复的托盘刷新，窗口位置和大小改在正常退出时统一保存。
 - 修复深色和毛玻璃主题下两段排序说明文字颜色不一致的问题。
 
-上游修复 PR [#42](https://github.com/SeaZhusp/LiteNote/pull/42) · [完整代码对比](https://github.com/morty6688/LiteNote/compare/v1.6.4...v1.6.5)
+已合入上游 · 2026-12-31 · [#42](https://github.com/SeaZhusp/LiteNote/pull/42) · [完整代码对比](https://github.com/morty6688/LiteNote/compare/v1.6.4...v1.6.5)
 
 ## [v1.6.4](https://github.com/morty6688/LiteNote/releases/tag/v1.6.4) · 2026-12-20
 

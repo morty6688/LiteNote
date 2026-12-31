@@ -43,7 +43,8 @@ Most to-do apps pile on features and grow heavy — not ideal for a sticky-on-de
 - **Priority & pinning** — Four importance levels (Normal / Attention / Important / Urgent, with Normal having no accent color), plus pinning for key tasks
 - **Due dates & recurrence** — Quick due dates like Today, Tomorrow and This weekend; daily, weekly (multiple weekdays) and monthly (multiple dates) repeats with a custom time; recurring tasks auto-advance to the next cycle
 - **Reminders** — Lead time from 1 to 1440 minutes (15 by default); choose a non-intrusive top-right popup or a system notification. The popup offers "Got it" and snooze presets of 5 / 10 / 15 / 30 minutes plus a custom value
-- **Notes & progress** — Attach a note and 0–100% progress to each task, visible right in the list
+- **Notes and deletion** — Hover over a task to reveal both buttons. Task text uses the full available width when the buttons are hidden.
+- **Progress** — Use the slider at the top of the context menu or in the notes panel to set progress in 5% steps. A blue fill and underline show progress in both normal and focus modes.
 
 ### Views & efficiency
 

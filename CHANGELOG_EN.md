@@ -2,7 +2,12 @@
 
 [README](README_EN.md) · [简体中文](CHANGELOG.md)
 
-Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2026-12-21. Merged means included in upstream `main` and does not imply an upstream release.
+Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2026-12-31. Merged means included in upstream `main` and does not imply an upstream release.
+
+## Unreleased
+
+- Task actions take no space until hover or keyboard navigation. Adjust progress from the context menu and see it on the row in both views. [#34](https://github.com/SeaZhusp/LiteNote/issues/34)
+- Synced upstream [#43](https://github.com/SeaZhusp/LiteNote/pull/43). Text exports use the last update time to display and sort completed tasks without a recorded completion time.
 
 ## [v1.6.5](https://github.com/morty6688/LiteNote/releases/tag/v1.6.5) · 2026-12-21
 
@@ -13,7 +18,7 @@ Changes are grouped by release of `codex/local-main`. Upstream status was checke
 - Each list handles its own visibility requests with a 15-second wait limit. LiteNote combines repeated tray refreshes and saves window positions and sizes on normal exit.
 - The two sorting hints now use the same settings text color in dark and glass themes.
 
-Upstream fixes [#42](https://github.com/SeaZhusp/LiteNote/pull/42) · [Full Changelog](https://github.com/morty6688/LiteNote/compare/v1.6.4...v1.6.5)
+Merged upstream · 2026-12-31 · [#42](https://github.com/SeaZhusp/LiteNote/pull/42) · [Full Changelog](https://github.com/morty6688/LiteNote/compare/v1.6.4...v1.6.5)
 
 ## [v1.6.4](https://github.com/morty6688/LiteNote/releases/tag/v1.6.4) · 2026-12-20
 
