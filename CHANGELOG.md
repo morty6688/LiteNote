@@ -4,9 +4,12 @@
 
 按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2027-01-01，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
 
-## 未发布
+## [v1.6.8](https://github.com/morty6688/LiteNote/releases/tag/v1.6.8) · 2027-01-01
 
-- Windows 上拖动清单时保留原尺寸，支持边缘和中心线对齐。蓝色参考线提示对齐，粉色数字实时显示相邻间距，接近等距时轻微吸附。修复了拖动时部分或全部参考线和间距标注不显示的问题。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- 拖动清单时实时显示蓝色边缘和中心参考线。横纵方向独立判断，相距 5 个逻辑像素以内时吸附，窗口保持原尺寸。
+- 粉色数字显示 128 个逻辑像素以内的相邻间距。把清单拖到另外两张之间可同时比较两侧间距，接近等距时轻微吸附。按住 Alt 可自由移动。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+
+上游 PR [#45](https://github.com/SeaZhusp/LiteNote/pull/45) · [完整代码对比](https://github.com/morty6688/LiteNote/compare/v1.6.7...v1.6.8)
 
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 

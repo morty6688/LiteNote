@@ -4,9 +4,12 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2027-01-01. Merged means included in upstream `main` and does not imply an upstream release.
 
-## Unreleased
+## [v1.6.8](https://github.com/morty6688/LiteNote/releases/tag/v1.6.8) · 2027-01-01
 
-- Blue guides align window edges and centers. Pink labels display nearby gaps while dragging, with gentle snapping near equal spacing. Moving a list preserves its size and leaves spacing freely adjustable. Fixed missing guides and gap labels during a drag. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Dragging now shows blue edge and center guides in real time. Each axis snaps independently within 5 logical pixels. Lists keep their size.
+- Pink labels show adjacent gaps within 128 logical pixels. Drag a list between two others to compare both gaps and snap gently near equal spacing. Hold Alt to move freely. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+
+Upstream PR [#45](https://github.com/SeaZhusp/LiteNote/pull/45) · [Full Changelog](https://github.com/morty6688/LiteNote/compare/v1.6.7...v1.6.8)
 
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 
