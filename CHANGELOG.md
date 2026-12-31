@@ -6,7 +6,7 @@
 
 ## 未发布
 
-- Windows 清单支持智能排列。拖动标题栏时，根据附近清单的行列和间距预览位置与尺寸，减少候选位置之间的跳动。松手后只调整当前清单。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+- Windows 上拖动清单时保留原尺寸，支持边缘和中心线对齐。三张清单接近等距时显示两段间距，其他位置可自由摆放。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
 
 ## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 
