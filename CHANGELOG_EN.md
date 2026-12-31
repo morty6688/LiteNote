@@ -4,9 +4,11 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2027-01-01. Merged means included in upstream `main` and does not imply an upstream release.
 
-## Unreleased
+## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 
 - On Windows, drag a list edge to align it with the corresponding edge of a nearby list. A guide spans both windows. Dragging the title bar only changes position. [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+
+Upstream PR [#45](https://github.com/SeaZhusp/LiteNote/pull/45) · [Full Changelog](https://github.com/morty6688/LiteNote/compare/v1.6.6...v1.6.7)
 
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 

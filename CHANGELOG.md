@@ -4,9 +4,11 @@
 
 按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2027-01-01，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
 
-## 未发布
+## [v1.6.7](https://github.com/morty6688/LiteNote/releases/tag/v1.6.7) · 2027-01-01
 
 - Windows 清单缩放时按同侧边缘的屏幕坐标对齐，参考线贯穿两张清单。拖动标题栏只对齐位置。 [#29](https://github.com/SeaZhusp/LiteNote/issues/29)
+
+上游 PR [#45](https://github.com/SeaZhusp/LiteNote/pull/45) · [完整代码对比](https://github.com/morty6688/LiteNote/compare/v1.6.6...v1.6.7)
 
 ## [v1.6.6](https://github.com/morty6688/LiteNote/releases/tag/v1.6.6) · 2027-01-01
 
