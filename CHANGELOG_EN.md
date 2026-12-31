@@ -6,6 +6,7 @@ Changes are grouped by release of `codex/local-main`. Upstream status was checke
 
 ## Unreleased
 
+- Choose a progress color or follow task priorities, adjust fill opacity, preview changes and restore defaults. The default is blue with 16% fill opacity.
 - Task actions take no space until hover or keyboard navigation. Adjust progress from the context menu and see it on the row in both views. [#34](https://github.com/SeaZhusp/LiteNote/issues/34)
 - Synced upstream [#43](https://github.com/SeaZhusp/LiteNote/pull/43). Text exports use the last update time to display and sort completed tasks without a recorded completion time.
 
