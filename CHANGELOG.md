@@ -4,9 +4,11 @@
 
 按 `codex/local-main` 的发布版本记录改动。上游状态核对至 2027-01-01，「已合并」表示改动已进入上游 `main`，不代表上游已发布。
 
-## 未发布
+## [v1.6.9](https://github.com/morty6688/LiteNote/releases/tag/v1.6.9) · 2027-01-01
 
 - 「关于轻签」新增维护者说明，分别提供维护分支和上游项目链接。
+
+[完整代码对比](https://github.com/morty6688/LiteNote/compare/v1.6.8...v1.6.9)
 
 ## [v1.6.8](https://github.com/morty6688/LiteNote/releases/tag/v1.6.8) · 2027-01-01
 

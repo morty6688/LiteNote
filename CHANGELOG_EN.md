@@ -4,9 +4,11 @@
 
 Changes are grouped by release of `codex/local-main`. Upstream status was checked on 2027-01-01. Merged means included in upstream `main` and does not imply an upstream release.
 
-## Unreleased
+## [v1.6.9](https://github.com/morty6688/LiteNote/releases/tag/v1.6.9) · 2027-01-01
 
 - About LiteNote identifies the maintainer and links to the maintenance branch and upstream project.
+
+[Full Changelog](https://github.com/morty6688/LiteNote/compare/v1.6.8...v1.6.9)
 
 ## [v1.6.8](https://github.com/morty6688/LiteNote/releases/tag/v1.6.8) · 2027-01-01
 
